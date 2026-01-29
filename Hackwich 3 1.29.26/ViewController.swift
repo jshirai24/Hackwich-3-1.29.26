@@ -21,19 +21,23 @@ class ViewController: UIViewController {
 
     @IBOutlet weak var ChangeColor: UIButton!
     
+    @IBOutlet weak var colorMessage: UILabel!
+    
     @IBAction func pressChangeColorPressed(_ sender: UIButton)
     {
         //Code Block
         if firstSentence == secondSentence {view.backgroundColor = .red }
-        else {view.backgroundColor = .blue}
+        else {view.backgroundColor = .blue
+            colorMessage.text = "This background color is \(thirdSentence)."
+            
+            
+        }
         }
             
             
             
         }
         
-  //Found on documentation: var backgroundColor: UIColor? { get set }
-        //Not sure yet
     
 
 
