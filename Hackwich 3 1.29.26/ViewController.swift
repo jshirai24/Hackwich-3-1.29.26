@@ -9,11 +9,31 @@ import UIKit
 
 class ViewController: UIViewController {
 
+   var firstSentence = "Yellow"
+    var secondSentence = "Green"
+    var thirdSentence = "cool"
+     
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
     }
 
+    @IBOutlet weak var ChangeColor: UIButton!
+    
+    @IBAction func pressChangeColorPressed(_ sender: UIButton)
+    {
+        //Code Block
+        if firstSentence == secondSentence {view.backgroundColor = .red }
+        else {view.backgroundColor = .blue}
+        }
+            
+            
+            
+        }
+        
+  //Found on documentation: var backgroundColor: UIColor? { get set }
+        //Not sure yet
+    
 
-}
 
