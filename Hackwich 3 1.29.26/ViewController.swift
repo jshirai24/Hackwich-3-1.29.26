@@ -17,11 +17,16 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
+        
+        colorMessage.text = ""
+        colorMessage.isHidden = true
     }
 
     @IBOutlet weak var ChangeColor: UIButton!
     
     @IBOutlet weak var colorMessage: UILabel!
+    
+
     
     @IBAction func pressChangeColorPressed(_ sender: UIButton)
     {
@@ -29,7 +34,7 @@ class ViewController: UIViewController {
         if firstSentence == secondSentence {view.backgroundColor = .red }
         else {view.backgroundColor = .blue
             colorMessage.text = "This background color is \(thirdSentence)."
-            
+            colorMessage.isHidden = false
             
         }
         }
